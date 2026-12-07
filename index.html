@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>(function(){var h=document.documentElement,l=null;try{var q=/[?&]lang=(es|en)\b/.exec(location.search);l=q?q[1]:null}catch(e){}if(!l){try{l=localStorage.getItem('lang')}catch(e){}}if(l==='en'){h.setAttribute('lang','en');h.classList.add('i18n-wait');setTimeout(function(){h.classList.remove('i18n-wait')},2500)}})();</script>
 <script>try{var __t=localStorage.getItem('theme');if(__t==='light'||__t==='dark')document.documentElement.setAttribute('data-theme',__t)}catch(e){}</script>
 <title>Tiziana Tombel — Social Media & Community Manager</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 100 100'><path d='M50 6 61.17 38.63 95.65 39.17 68.07 59.87 78.21 92.83 50 73 21.79 92.83 31.93 59.87 4.35 39.17 38.83 38.63Z' fill='%23e2f53b' stroke='%233e271f' stroke-width='6' stroke-linejoin='round'/></svg>">
@@ -381,16 +380,9 @@ dialog{border-radius:16px}
 .dlgin .cat2,.fc-n{border-radius:6px}
 @media (prefers-reduced-motion:reduce){.hst{animation:none}}
 /* ===== Idioma ES / EN ===== */
-html:not([lang="en"]) [data-only="en"]{display:none!important}
 html.i18n-wait body{visibility:hidden}
 .bar{position:relative}
-.lang-btn{position:absolute;right:var(--gut);top:50%;margin-top:-18px;width:36px;height:36px;padding:0;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:13px;font-weight:700;letter-spacing:0;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.4,.5,1),background .15s,border-color .28s,color .2s}
-.lang-btn:hover{background:var(--lime);border-color:var(--lime);color:var(--onacc);transform:translateY(-3px) rotate(-8deg)}
-@media (max-width:820px){.lang-btn{top:12px;margin-top:0;width:34px;height:34px}}
-.now{display:inline-flex;align-items:center;gap:10px;margin:36px 0 0;padding:9px 18px 9px 14px;border:1.5px solid var(--ink);border-radius:22px;font-size:clamp(15px,1.5vw,18px);font-weight:600;letter-spacing:-.02em;line-height:1.25;text-align:left}
-.now i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--lime);border:1.5px solid var(--ink)}
-.js-anim .hero .now{animation:up .8s cubic-bezier(.2,.8,.2,1) .7s backwards}
-/* ===== Cards: Exchange + Work & Travel ===== */
+/* ===== Cards: Work & Travel ===== */
 .wts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;margin-top:96px;align-items:stretch}
 .wts .wt{display:block;margin-top:0;background:var(--tint);border-radius:18px;padding:clamp(24px,3vw,44px)}
 .wts .wt h2{font-size:clamp(32px,3.4vw,48px)}
@@ -404,7 +396,6 @@ html.i18n-wait body{visibility:hidden}
 <nav class="nl" id="nav" aria-label="Secciones principales" data-a="aria-label:navMain"><a href="#home" class="on" lang="en">Home</a><a href="#social" lang="en">Social Media</a></nav>
 <a class="logo" href="#home" aria-label="Tiziana Tombel, inicio" data-a="aria-label:logoA"><svg class="spin" viewBox="0 4 100 100" aria-hidden="true"><path d="M50 6 61.17 38.63 95.65 39.17 68.07 59.87 78.21 92.83 50 73 21.79 92.83 31.93 59.87 4.35 39.17 38.83 38.63Z"/></svg><span class="wm">Tiziana Tombel</span></a>
 <nav class="nr" aria-label="Más secciones" data-a="aria-label:navMore"><a href="#proyectos" lang="en">Projects</a><a href="#quien" lang="en">About me</a></nav>
-<button class="lang-btn" id="lang" type="button" lang="en" aria-label="Switch to English" title="Switch to English">EN</button>
 </div></header>
 <div class="col"><main id="contenido" tabindex="-1">
 <div class="page on" id="home">
@@ -413,7 +404,6 @@ html.i18n-wait body{visibility:hidden}
 <h1 data-i="heroH">Hola,<br><span class="tilt">soy Tiziana.</span></h1>
 <div class="rule"></div>
 <p class="role"><span>Social Media &amp;<br>Community Manager</span></p>
-<p class="now" data-only="en"><i aria-hidden="true"></i>Currently on exchange at Bocconi University, Milan</p>
 </div>
 </section>
 <section class="w" id="sobre"><h2 data-i="aboutH">Sobre mí</h2>
@@ -423,7 +413,7 @@ html.i18n-wait body{visibility:hidden}
 <a class="btn" href="https://www.linkedin.com/in/tiziana-tombel-8a77ba2a0/" target="_blank" rel="noopener">LinkedIn</a>
 <a class="btn" href="https://drive.google.com/file/d/1s4uMGG3Zv9ueaoAohLSLPr5SKrPg2Kcz/view?usp=sharing" target="_blank" rel="noopener">CV</a></div>
 <div class="box"><small data-i="soft">Softwares</small><div class="chips"><span>Canva</span><span>CapCut</span><span>Figma</span></div>
-<small style="margin-top:24px">Skills</small><div class="chips" data-i="skills"><span>Atención al detalle</span><span>Análisis de métricas</span><span>Diseño y producción de piezas</span><span>Trend forecasting</span><span>Creatividad</span><span>Edición de videos</span><span>Gestión de comunidad</span></div><small data-only="en">Languages</small><div class="chips" data-only="en"><span>Spanish (native)</span><span>English</span><span>Italian (learning)</span></div></div></div></section>
+<small style="margin-top:24px">Skills</small><div class="chips" data-i="skills"><span>Atención al detalle</span><span>Análisis de métricas</span><span>Diseño y producción de piezas</span><span>Trend forecasting</span><span>Creatividad</span><span>Edición de videos</span><span>Gestión de comunidad</span></div></div></div></section>
 <section class="w" id="cursos"><h2 data-i="coursesH">Cursos y <span class="tilt">certificados</span></h2>
 <div class="cvw"><ul class="cv" id="cv"></ul></div></section>
 <section class="w" id="ir"><h2 data-i="exploreH">Explorá mi portfolio</h2><div class="go" id="go"></div></section>
@@ -457,12 +447,7 @@ html.i18n-wait body{visibility:hidden}
 <p class="lead" style="margin-top:14px" data-i="whoLead">Soy community manager en Buenos Aires y estudio la Licenciatura en Publicidad en UADE. Me gusta que cada marca suene a sí misma: trabajo con ideas claras, atención a los detalles y resultados que se puedan medir. Soy creativa y observadora, me interesan las marcas, la comunicación digital y la moda, y a futuro quiero crecer hacia la dirección creativa y la construcción de universos de marca.</p></div>
 <div class="tray" id="tray" aria-hidden="true"></div>
 </div>
-<div class="wts"><div class="wt" data-only="en"><h2>Exchange in <span class="tilt pk">Milan</span></h2><p class="cat">Italy</p>
-<div class="txt" style="margin-top:20px">
-<p>I’m currently on exchange at Bocconi University in Milan, as part of my degree at UADE. After my Work &amp; Travel in Germany, this is another step in my interest in studying and working in international contexts.</p>
-<p>While I’m here, I’m learning Italian and looking for opportunities to keep growing in Italy.</p>
-</div></div>
-<div class="wt"><h2>Work and <span class="tilt pk">Travel</span></h2><p class="cat" data-i="germany">Alemania</p>
+<div class="wts"><div class="wt"><h2>Work and <span class="tilt pk">Travel</span></h2><p class="cat" data-i="germany">Alemania</p>
 <div class="txt" style="margin-top:20px" data-i="wtTxt">
 <p>Entre enero y marzo de 2026 tuve la oportunidad de participar en un programa de Work &amp; Travel con destino Alemania, donde trabajé en Elmar Jung Product Solutions, una de las principales compañías de logística ubicada en Neunkirchen, Saar.</p>
 <p>En esta experiencia no solo tuve la oportunidad de trabajar y conocer una cultura completamente distinta, sino también de desarrollar habilidades a nivel personal y profesional. Aprender a adaptarme a un nuevo entorno, comunicarme en otro idioma, resolver situaciones fuera de mi zona de confort y convivir con personas de diferentes partes del mundo fueron desafíos que me permitieron crecer, ganar independencia y ampliar mi perspectiva.</p>
@@ -496,14 +481,12 @@ html.i18n-wait body{visibility:hidden}
 var $=function(i){return document.getElementById(i)};
 
 /* ===== Idioma (ES / EN) ===== */
-var LANG=(function(){var m=/[?&]lang=(es|en)\b/.exec(location.search);if(m)return m[1];try{var v=localStorage.getItem('lang');if(v==='es'||v==='en')return v}catch(e){}return 'es'})();
+var LANG='es';
 var EN={
 skip:'Skip to content',
 navMain:'Main sections',navMore:'More sections',logoA:'Tiziana Tombel, home',
 heroH:'Hi,<br><span class="tilt">I’m Tiziana.</span>',
 aboutH:'Get to know me',
-abt1:'I’m Tiziana Tombel, an advanced student of the <b>Bachelor’s degree in Advertising</b> at the <b>Universidad Argentina de la Empresa</b> (UADE) in Buenos Aires, currently on exchange at <b>Bocconi University</b> in Milan. I’m creative, observant and detail-oriented, with a strong interest in brands, <b>digital communication</b> and the fashion industry.',
-abt2:'I want to work with brands that have a clear identity and purpose and share my values. In the long run, I’m aiming for <b>creative direction</b> and building brand universes. I’m learning Italian and looking for opportunities to keep growing in Italy. <b>I’m open to exciting opportunities.</b>',
 soft:'Software',
 skills:'<span>Attention to detail</span><span>Metrics analysis</span><span>Design and content production</span><span>Trend forecasting</span><span>Creativity</span><span>Video editing</span><span>Community management</span>',
 coursesH:'Courses &amp; <span class="tilt">certificates</span>',
@@ -516,7 +499,6 @@ projLead:'Personal projects and university work: an independent fashion and pop 
 carousel:'carousel',
 fanHelp:'Use the left and right arrow keys to switch projects.',
 whoH:'About me',
-whoLead:'I’m a community manager from Buenos Aires, currently on exchange at Bocconi University in Milan, where I’m also learning Italian. I study the Bachelor’s degree in Advertising at UADE. I like every brand to sound like itself: I work with clear ideas, attention to detail and results that can be measured. I’m creative and observant, I’m interested in brands, digital communication and fashion, and in the future I want to grow towards creative direction and building brand universes.',
 germany:'Germany',
 wtTxt:'<p>Between January and March 2026, I took part in a Work &amp; Travel program in Germany, where I worked at Elmar Jung Product Solutions, one of the leading logistics companies, based in Neunkirchen, Saar.</p><p>This experience let me not only work and get to know a completely different culture, but also develop personal and professional skills. Adapting to a new environment, communicating in another language, solving problems outside my comfort zone and living with people from different parts of the world were challenges that helped me grow, gain independence and broaden my perspective.</p><p>Outside of work, the experience was incredible: I made friends from all over the world, learned to communicate in situations where the common language was often German, and understood what it means to adapt quickly to cultures and ways of living different from mine. This stage strengthened my command of languages and my interest in continuing to train in international contexts.</p>',
 themeA:'Choose color mode',lightA:'Light mode',darkA:'Dark mode',
@@ -542,8 +524,6 @@ function applyStatic(){
     pairs.forEach(function(p){var kv=p.split(':');el.setAttribute(kv[0],(en&&EN[kv[1]]!==undefined)?EN[kv[1]]:el.__esa[kv[0]])});
   });
   [].forEach.call(document.querySelectorAll('header nav a'),function(a){if(en)a.removeAttribute('lang');else a.setAttribute('lang','en')});
-  var b=$('lang'),o=en?'es':'en',lab=en?'Cambiar a español':'Switch to English';
-  b.textContent=o.toUpperCase();b.setAttribute('lang',o);b.setAttribute('aria-label',lab);b.title=lab;
 }
 applyStatic();
 var tools=['Notion','Claude','ChatGPT','Gemini','CapCut','Canva','Figma'];
@@ -1028,7 +1008,6 @@ function setLang(l){
   try{localStorage.setItem('lang',l)}catch(e){}
   try{var u=new URL(location.href);if(l==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}
 }
-$('lang').addEventListener('click',function(){setLang(LANG==='en'?'es':'en')});
 
 go();
 document.documentElement.classList.remove('i18n-wait');
